@@ -24,26 +24,16 @@
     <div class="header-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button></div>
   </header>
   <main class="wide wave-main">
-    <div class="wave-hero">
+    <div class="wave-hero wave-hero-text">
       <div>
         <p class="eyebrow">EUREKA@KK12 CONCEPT · NOT DEPLOYED</p>
         <h1>Meet <span class="heading-emphasis">WaveLens.</span></h1>
         <p class="wave-lead">HiFiPulse helps us <strong>find</strong> a recurring connection problem. WaveLens asks a second question: could a low-cost, passive Fresnel zone plate help at one specific position—without making nearby positions worse?</p>
-        <p>It is a proposed experiment, not a proven Wi-Fi fix. We have not documented a built plate, a measured gain or a campus installation. The drawing is a design illustration, not a photograph of a working device.</p>
+        <p>WaveLens is the proposed physical part of our PITRAM grant-stage pitch. A finished plate is not required now: funding would support design, materials and controlled testing. WaveLens has not been documented as built or validated; it is not a proven Wi-Fi fix. No measured gain or campus installation is documented here. The schematic is a design illustration, not a photograph of a working device.</p>
         <a class="btn" href="wavelens-showcase.html">Open the original interactive showcase →</a>
         <p><a href="index.html">Try the HiFiPulse speed test →</a></p>
       </div>
-      <figure class="wave-figure">
-        <svg viewBox="0 0 240 240" role="img" aria-labelledby="wave-diagram-title wave-diagram-desc">
-          <title id="wave-diagram-title">Illustration of a four-zone Fresnel plate</title>
-          <desc id="wave-diagram-desc">Alternating open and covered concentric zones, shown as a conceptual top-down pattern; not a tested Wi-Fi prototype.</desc>
-          <circle class="wave-zone-covered" cx="120" cy="120" r="94"/>
-          <circle class="wave-zone-open" cx="120" cy="120" r="78"/>
-          <circle class="wave-zone-covered" cx="120" cy="120" r="62"/>
-          <circle class="wave-zone-open" cx="120" cy="120" r="42"/>
-        </svg>
-        <figcaption>Concept diagram · alternating open and foil-covered rings · not to scale</figcaption>
-      </figure>
+
     </div>
 
     <section class="wave-loop" aria-labelledby="wave-loop-heading">
@@ -56,13 +46,23 @@
       </ol>
     </section>
 
+    <section class="wave-grant" aria-labelledby="wave-grant-heading">
+      <div><p class="eyebrow">PITRAM / IMPLEMENTATION POTENTIAL</p><h2 id="wave-grant-heading">What a grant would let us test</h2></div>
+      <div>
+        <p><strong>Problem:</strong> students report fluctuating Wi-Fi and possible dead zones; a browser test can establish repeated performance patterns but not prove an RF cause.</p>
+        <p><strong>Proposed solution:</strong> use HiFiPulse to identify a candidate location, diagnose signal with appropriate tools, calculate the actual source–plate–receiver geometry, then build a WaveLens prototype and compare baseline, plate and same-size control. A plate is one hypothesis, not the automatic fix for every slow connection.</p>
+        <p><strong>Potential impact:</strong> a validated response could inform study choices and better-targeted campus IT investigation without assuming everyone can fall back on paid mobile data. The first milestone is credible evidence—including null results and effects on other seats—not a promised speed gain.</p>
+        <p>Start with a small consent-based UM study, seek lecturer and IT/facilities approval for any placement, document full costs and repeatable methods, then assess whether findings transfer to other universities. <a href="pitram/presentation.html">Five-slide pitch</a> · <a href="pitram/PRESENTATION_TEMPLATE.md">Full six-category judging checklist</a> · <a href="#poster-diagram">Supplied poster diagram</a>.</p>
+      </div>
+    </section>
+
     <section class="wave-science" aria-labelledby="wave-science-heading">
       <div><p class="eyebrow">ASASI WAVE OPTICS</p><h2 id="wave-science-heading">From path difference to a testable idea.</h2></div>
       <div>
         <p>Alternating concentric zones select parts of a wavefront that could add more favourably at a chosen focus. It is a way to explore <strong>diffraction and interference</strong>; Young’s slits and Newton’s rings are helpful analogies for superposition, but they are not proof of radio performance in a real room.</p>
-        <figure class="wave-schematic">
-          <img src="assets/wavelens-schematic.svg" width="900" height="480" alt="WaveLens schematic: four alternating open and covered concentric zones beside idealised parallel wavefronts converging 15 cm behind a plate. Boundary radii 9.8, 14.4, 18.3 and 21.9 cm at 5.18 GHz; not a measured Wi-Fi result.">
-          <figcaption>Idealised plane-wave schematic, not a cutting plan or measured RF performance. <a href="assets/wavelens-schematic.svg" download="wavelens-schematic.svg">Download the SVG</a> · <a href="wavelens-showcase.html">Explore the interactive SVG</a>.</figcaption>
+        <figure class="wave-schematic" id="poster-diagram">
+          <a href="assets/wavelens-poster-diagram.png" aria-label="Open the supplied WaveLens poster diagram at full size"><img src="assets/wavelens-poster-diagram.png" width="2400" height="1200" alt="User-supplied WaveLens poster diagram showing a front elevation with concentric open and foil-covered zones and a side-view focusing concept. The image includes unverified gain and dimensional claims; see the note below." loading="lazy"></a>
+          <figcaption>Supplied WaveLens poster diagram, displayed as provided. <a href="assets/wavelens-poster-diagram.png" download>Download the full-size PNG</a>. <strong>Design-stage caution:</strong> the image labels +3 to +5 dB as measured, but this result is not documented here. Its 40 cm plate, ring radii and 15 cm focusing geometry are not a verified cut plan for a real router–receiver setup; use the corrected idealised plane-wave calculation below before fabrication. The illustration is not evidence of an RF gain.</figcaption>
         </figure>
         <div class="wave-formula"><span>Plane-wave zone boundary</span><strong>rₙ = √[nλf + (nλ/2)²]</strong><small>λ ≈ 5.79 cm at 5.18 GHz. For a focus 15 cm behind the plate, four boundaries are approximately 9.8, 14.4, 18.3 and 21.9 cm: about 43.9 cm across. These dimensions apply only to this idealised geometry.</small></div>
         <p>A finite-distance source and receiver need a different phase calculation. <strong>“15 cm focal length” does not mean placing the plate 15 cm from a router to improve a distant seat.</strong> The plate redistributes energy, not amplifies it; indoor reflections, channel changes and alignment can defeat the idea.</p>
@@ -73,7 +73,7 @@
       <div><p class="eyebrow">WHAT IS REAL TODAY?</p><h2 id="wave-status-heading">Separate the tool from the hypothesis.</h2></div>
       <div class="wave-status-list">
         <div><strong>Browser prototype</strong><p>HiFiPulse can run an opt-in test and show local history and approximate map observations. Shared publication depends on a separately deployed data service.</p></div>
-        <div><strong>Proposed physical experiment</strong><p>WaveLens has not been documented as built or validated here. “Under RM5” is a materials-cost target, not a verified total. No gain or throughput improvement is claimed.</p></div>
+        <div><strong>Grant-stage physical experiment</strong><p>The competition proposal does not require a built plate now. If funded, we would build and validate WaveLens before claiming any effect. “Under RM5” is a materials-cost target, not a verified total; gain and throughput improvement are unknown.</p></div>
         <div><strong>Before a campus trial</strong><p>Build and measure a controlled prototype, confirm the actual Wi-Fi channel, record costs and off-axis effects, and obtain appropriate lecturer and UM IT/facilities permission. A null result is still useful.</p></div>
       </div>
     </section>
