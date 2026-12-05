@@ -1,6 +1,6 @@
 # PITRAM presentation template — HiFiPulse × WaveLens
 
-Open [`presentation.html`](presentation.html) for the five-slide, offline-friendly deck. Use Previous/Next or left/right arrows; Print/Save PDF reveals all slides. This is a **template**, not evidence of a built plate or demonstrated improvement.
+Open [`presentation.html`](presentation.html) for the five-slide, offline-friendly deck. Use Previous/Next or left/right arrows; Print/Save PDF reveals all slides. This is a **grant-stage template**: the competition does not require a finished physical prototype now; if selected, grant funding would enable development and validation. The template is not evidence of a built plate or demonstrated improvement.
 
 ## Slide sequence
 
@@ -17,10 +17,19 @@ Open [`presentation.html`](presentation.html) for the five-slide, offline-friend
 | Problem description | 10% | Specific fluctuation/dead-zone experience; distinguish reports from measurements. |
 | Proposed solution | 20% | Working browser demo vs. proposed physical experiment; explain physics and controls. |
 | Positive impact | 30% | Student, equity, and UM impact *as hypotheses* with validation measures. |
-| Implementation potential at UM/universities | 20% | Consent, UM IT/facilities approval, privacy, sample thresholds, repeatability, costs and a transferable method. |
+| Implementation potential at UM/universities | 20% | Grant-stage milestones: confirm geometry and budget, obtain lecturer/UM IT/facilities approval, build and test with consent, privacy, repeatability and a transferable method. No prototype is required at submission. |
 | Project presentation | 10% | Five clear slides; readable visuals; a truthful live demo or a clearly described protocol. |
 | Infographic poster | 10% | A labelled **proposed** plate diagram, measurement loop, status key, and only real plots/data. |
 | **Total** | **100%** | Confirm eligibility, category and weighting with organisers. |
+
+## What to prepare for the pitch and poster
+
+- **Project title + team:** keep the five named creators in the agreed order. Fill confirmed full names, positions, biographies, project contributions and approved photos only when supplied by the team; see [`../about.html#creators-heading`](../about.html#creators-heading) and [`CREATORS_EDITING.md`](CREATORS_EDITING.md).
+- **Problem (10%):** show a real example or clearly marked scenario of fluctuating Wi-Fi and reported possible dead zones; never label a self-report as a verified signal measurement.
+- **Solution (20%):** demonstrate the existing website; show the [user-supplied WaveLens poster diagram](../assets/wavelens-poster-diagram.png) as a proposed design, not a photograph or measured improvement. The image itself includes unverified gain and dimensions: explicitly correct these when presenting.
+- **Positive impact (30%):** explain how student choices, digital equity and IT triage could improve, with criteria to check whether they actually do.
+- **Implementation potential (20%):** outline a grant-funded sequence (permission → design/budget → build → controlled comparison → report), including how a limited UM pilot could be repeated elsewhere.
+- **Presentation + infographic (10% each):** keep the five-part narrative readable. Label prototypes, proposals and measurements distinctly. Before submitting the supplied poster diagram as an infographic, remove or qualify its unsupported “measured forward gain +3 to +5 dB” and recalculate the 40 cm plate dimensions and finite-distance geometry; do not present them as verified results.
 
 ## Evidence to gather before presenting results
 
