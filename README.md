@@ -81,6 +81,7 @@ About, Guide, Map, Rankings and Planner have an opt-in **Quick options** drawer.
 | `config.js` | Test endpoints, map settings and external data-service URLs |
 | `apps-script/Code.gs`, `apps-script/README.md` | Optional replacement sheet receiver and manual, additive migration/deployment guide (not auto-deployed) |
 | `wavelens.html` | Proposed EUREKA@KK12 Fresnel-zone experiment; physics, limitations and validation plan (not a tested device) |
+| `pitram/` | Offline five-slide presentation template, scoring checklist and links to the full proposal (which remains at `PITRAM_PROPOSAL.md`) |
 | `CHANGELOG.md` | Development milestones and upcoming changes |
 
 ## Roadmap
