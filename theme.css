@@ -917,3 +917,7 @@ body { font-size: 1.025rem; line-height: 1.62; }
 .wavelens-trigger:hover, .wavelens-trigger:focus-visible { background: var(--green-light); color: var(--green); transform: translateX(-4px); }
 @media (max-width: 440px) { .wavelens-trigger { top: calc(50% + 64px); padding: 10px 7px; } }
 @media (prefers-reduced-motion: reduce) { .wavelens-trigger:hover { transform: none; } }
+/* Standalone downloadable schematic on the WaveLens concept page. */
+.wave-schematic { margin: 24px 0; }
+.wave-schematic img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.wave-schematic figcaption { margin-top: 9px; color: var(--muted); font-size: .84rem; line-height: 1.55; }
