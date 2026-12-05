@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">WaveLens proposed zone-plate schematic</title>
+  <desc id="desc">Idealised plane-wave design at 5.18 GHz. Left: alternating open and covered concentric zones, with boundary radii 9.8, 14.4, 18.3 and 21.9 centimetres. Right: parallel incident wavefronts pass through open zones toward a design focus 15 centimetres behind the plate. Not a cut template or a prediction of Wi-Fi gain.</desc>
+  <rect width="900" height="480" rx="12" fill="#f6f5f1"/>
+  <g font-family="system-ui, sans-serif" fill="#232a27">
+    <text x="30" y="42" font-size="20" font-weight="700">WAVELENS / IDEALISED PLANE-WAVE GEOMETRY</text>
+    <text x="30" y="70" font-size="15" fill="#53665a">Proposed design study · 5.18 GHz · wavelength ≈ 5.79 cm</text>
+    <text x="56" y="112" font-size="17" font-weight="700">01  Front view</text>
+    <text x="477" y="112" font-size="17" font-weight="700">02  Side view (schematic)</text>
+    <g transform="translate(229 270)">
+      <circle r="138" fill="#255d49"/>
+      <circle r="115" fill="#f6f5f1"/>
+      <circle r="90" fill="#255d49"/>
+      <circle r="61" fill="#f6f5f1"/>
+      <circle r="138" fill="none" stroke="#232a27" stroke-width="2"/>
+    </g>
+    <text x="100" y="425" font-size="15">Open 1 &amp; 3  ·  covered 2 &amp; 4</text>
+    <g stroke="#255d49" stroke-width="2.5" fill="none">
+      <path d="M484 182h125 M484 219h125 M484 256h125 M484 293h125 M484 330h125"/>
+      <path d="M619 174v53 M619 284v53" stroke-width="9"/>
+    </g>
+    <g stroke="#a06124" stroke-width="2.5" stroke-dasharray="7 6" fill="none">
+      <path d="M619 236 776 256 619 275"/>
+    </g>
+    <circle cx="776" cy="256" r="6" fill="#a06124"/>
+    <path d="M619 358v16h157v-16" stroke="#53665a" stroke-width="2" fill="none"/>
+    <text x="643" y="397" font-size="15">f = 15 cm behind plate</text>
+    <text x="746" y="232" font-size="14">focus</text>
+    <text x="58" y="459" font-size="14" fill="#53665a">Boundary radii: 9.8 / 14.4 / 18.3 / 21.9 cm · outer diameter ≈ 43.9 cm · not a cut-ready template or measured Wi-Fi result</text>
+  </g>
+</svg>
