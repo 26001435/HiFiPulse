@@ -4,6 +4,8 @@ Development milestones for HiFiPulse. Pull-request numbers below describe merged
 
 ## Unreleased
 
+- Added the user-supplied HiFiPulse × WaveLens interactive showcase HTML to the website, retaining its original animation and interactive SVG logic. Added website-aligned light/dark colours, the shared persistent theme switch, and a quick-test tab; a WaveLens tab sits beside Quick options on secondary pages. Linked the showcase from the site navigation and WaveLens page.
+
 - Added an EUREKA@KK12 WaveLens companion-concept page and linked it from About, Speed test and the Wi-Fi guide. WaveLens remains an unbuilt/unvalidated RF experiment in the repository; no gain or cost claim is made.
 
 - Replaced individual speed markers with sparse, labelled observation cells (eligible GPS fixes only). Kept every filtered test in the detailed sidebar and separated incomplete attempts from measured medians; no unobserved area is inferred. Reorganized map controls and statistics and moved Rankings daily figures above the evidence layout.
