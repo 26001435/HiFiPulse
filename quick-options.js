@@ -25,6 +25,14 @@
       '<section class="quick-trail" aria-labelledby="quick-trail-heading"><p class="eyebrow">EXPLORE AT YOUR PACE</p><h3 id="quick-trail-heading">Campus field trail</h3><p class="quick-trail-progress" aria-live="polite"></p><ol><li data-trail="map"><a href="map.html">Explore the map</a><span>Not yet visited</span></li><li data-trail="guide"><a href="guide.html">Read the Wi-Fi guide</a><span>Not yet visited</span></li><li data-trail="test">Finish a quick reading<span>Not yet measured</span></li></ol><p class="quick-trail-note">A private, browser-session checklist—not a network score or competition. The quick result is never stored.</p></section>';
     document.body.appendChild(trigger);
     document.body.appendChild(panel);
+    if (location.pathname.split('/').pop() !== 'wavelens-showcase.html') {
+      var waveLink = document.createElement('a');
+      waveLink.href = 'wavelens-showcase.html';
+      waveLink.className = 'wavelens-trigger';
+      waveLink.textContent = 'WaveLens';
+      waveLink.setAttribute('aria-label', 'Explore the WaveLens interactive showcase');
+      document.body.appendChild(waveLink);
+    }
 
     var profile = panel.querySelector('#quick-profile');
     var start = panel.querySelector('.quick-start');

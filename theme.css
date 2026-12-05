@@ -912,3 +912,8 @@ body { font-size: 1.025rem; line-height: 1.62; }
 .vision-next ul { padding-left: 22px; }
 .vision-next li + li { margin-top: 11px; }
 .vision-next strong { color: var(--ink); }
+/* Companion to the quick-options side tab: direct access to the WaveLens exhibit. */
+.wavelens-trigger { position: fixed; z-index: 2099; top: calc(50% + 75px); right: 0; writing-mode: vertical-rl; text-orientation: mixed; padding: 14px 9px; border: 1px solid var(--line); border-radius: 9px 0 0 9px; background: var(--surface); color: var(--green); font-size: .83rem; font-weight: 700; text-decoration: none; box-shadow: -3px 5px 18px #0002; }
+.wavelens-trigger:hover, .wavelens-trigger:focus-visible { background: var(--green-light); color: var(--green); transform: translateX(-4px); }
+@media (max-width: 440px) { .wavelens-trigger { top: calc(50% + 64px); padding: 10px 7px; } }
+@media (prefers-reduced-motion: reduce) { .wavelens-trigger:hover { transform: none; } }
