@@ -1,5 +1,7 @@
 # HiFiPulse
 
+For the full feature inventory, build story, inspiration, project narrative and research status, see [Project.md](Project.md).
+
 **The living nervous system for campus connectivity** — a student-facing prototype for measuring network performance and understanding access around Universiti Malaya (UM), initially focused on PASUM, KK11 and KK12.
 
 A student can test the connection they are actually using, label the place and network, and inspect approximate results on a campus map. The project also provides historical views, a study-space finder, student-reported dead zones and a practical Wi-Fi guide. It does **not** claim live seat occupancy, automatic carrier detection or a verified coverage map.
