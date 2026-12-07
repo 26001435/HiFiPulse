@@ -1,6 +1,6 @@
 # PITRAM presentation workspace
 
-- [Presentation (five-slide HTML template)](presentation.html) — works offline and can print to PDF.
+- [Proposal Presentation (five-slide HTML template)](presentation.html) — works offline and can print to PDF. The [homepage download section](../index.html#proposal-presentation-heading) provides individual HTML/CSS/JS files and a [one-click ZIP](proposal-presentation.zip) with all three. Extract the ZIP before opening `presentation.html`.
 - [Slide notes, judge scoring and evidence checklist](PRESENTATION_TEMPLATE.md) — includes all six user-provided scoring categories (100% total) and the grant-stage development plan.
 - [Creator profile editing guide](CREATORS_EDITING.md) — add approved photos, positions, biographies and project contributions to About us when supplied by the team.
 - [Full HiFiPulse proposal](../PITRAM_PROPOSAL.md) — kept at its original path to preserve existing links and earlier content.
