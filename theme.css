@@ -949,3 +949,16 @@ img.creator-photo { padding: 0; }
 .wave-schematic { scroll-margin-top: 20px; }
 .wave-schematic a:focus-visible img { outline: 3px solid var(--green); outline-offset: 3px; }
 .wave-schematic figcaption { max-width: 95ch; }
+/* Homepage entry point for the downloadable PITRAM presentation. */
+.proposal-presentation { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, .8fr); gap: clamp(24px, 5vw, 70px); margin: 28px 0 66px; padding: 29px 0 37px; border-top: 2px solid var(--sea); border-bottom: 1px solid var(--line); }
+.proposal-presentation > div { min-width: 0; }
+.proposal-presentation h2 { font-family: var(--display-font); font-size: clamp(1.7rem, 3vw, 2.6rem); font-weight: 500; line-height: 1.15; letter-spacing: -.04em; margin: 0 0 12px; }
+.proposal-presentation p { max-width: 62ch; color: var(--muted); line-height: 1.65; }
+.proposal-preview { display: inline-block; font-weight: 700; margin-top: 8px; }
+.proposal-downloads { display: grid; align-content: start; }
+.proposal-downloads a { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--line); font-weight: 700; text-decoration: none; }
+.proposal-downloads a:first-child { border-top: 1px solid var(--line); }
+.proposal-downloads a:hover, .proposal-downloads a:focus-visible { background: var(--green-light); }
+.proposal-downloads a span { color: var(--muted); font-size: .8rem; font-weight: 400; text-align: right; overflow-wrap: anywhere; }
+.proposal-downloads p { font-size: .78rem; }
+@media (max-width: 700px) { .proposal-presentation { grid-template-columns: 1fr; gap: 15px; } }
