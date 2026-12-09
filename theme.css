@@ -1005,3 +1005,41 @@ html { scroll-padding-top: calc(var(--site-header-height, 90px) + 18px); }
 .site-socials-credit { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 16px; margin: 16px 0 0; color: var(--muted); font-size: .75rem; }
 @media (max-width: 700px) { .site-socials-inner { grid-template-columns: 1fr; } }
 @media print { .site-socials { display: none !important; } }
+/* Square HiFiPulse artwork includes its own wordmark; keep the header mark legible. */
+.brand-logo { width: 52px; height: 52px; max-width: 52px; max-height: 52px; object-fit: contain; }
+.brand { flex: none; }
+@media (max-width: 680px) { .brand-logo { width: 44px; height: 44px; max-width: 44px; max-height: 44px; } }
+/* Pre-test preparation sits above the full workspace, not inside the results. */
+.test-reminder { display: grid; grid-template-columns: minmax(190px, .65fr) minmax(0, 1.5fr); gap: clamp(20px, 4vw, 54px); border-top: 2px solid var(--sea); border-bottom: 1px solid var(--line); padding: 18px 0 22px; margin: 0 0 32px; }
+.test-reminder h2, .metric-primer h2, .speed-sdg h2 { font-family: var(--display-font); font-size: clamp(1.5rem, 2.7vw, 2.3rem); font-weight: 500; line-height: 1.16; letter-spacing: -.04em; margin: 0; }
+.test-reminder ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); list-style: none; margin: 0; padding: 0; counter-reset: ready; }
+.test-reminder li { min-width: 0; border-left: 2px solid var(--green); padding-left: 13px; counter-increment: ready; }
+.test-reminder li::before { content: '0' counter(ready); display: block; color: var(--sea); font-size: .75rem; font-weight: 800; margin-bottom: 5px; }
+.test-reminder strong, .test-reminder span { display: block; }
+.test-reminder strong { line-height: 1.3; }
+.test-reminder span { font-size: .82rem; color: var(--muted); line-height: 1.5; margin-top: 6px; }
+.metric-primer { display: grid; grid-template-columns: minmax(190px, .7fr) minmax(0, 1.6fr); gap: clamp(20px, 5vw, 65px); border-top: 2px solid var(--sea); padding: 27px 0 39px; margin: 0 0 42px; }
+.metric-primer-intro p:not(.eyebrow) { color: var(--muted); font-size: .9rem; max-width: 48ch; }
+.metric-primer-intro a, .speed-sdg a { font-weight: 700; }
+.metric-primer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(18px, 3vw, 40px); margin: 0; }
+.metric-primer-grid > div { min-width: 0; border-top: 1px solid var(--line); padding: 14px 0 18px; }
+.metric-primer dt { font-size: 1.12rem; font-weight: 700; }
+.metric-primer dt span { color: var(--sea); font-size: .75rem; }
+.metric-primer dd { margin: 7px 0 0; color: var(--muted); font-size: .88rem; line-height: 1.6; }
+.speed-sdg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(22px, 5vw, 70px); margin: 36px 0 65px; padding: 25px clamp(22px, 4vw, 52px); border-left: 4px solid var(--green); background: var(--green-light); }
+.speed-sdg p:not(.eyebrow) { margin: 0 0 14px; line-height: 1.65; }
+/* Deliberate alternation: objective columns, rather than another list of rows. */
+@media (min-width: 901px) {
+  .about-main .about-objective-list { max-width: none; margin: 20px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 44px); }
+  .about-main .about-objective { display: block; min-width: 0; border-top: 2px solid var(--sea); }
+  .about-main .about-objective .about-index { display: block; margin-bottom: 14px; }
+}
+@media (max-width: 950px) {
+  .test-reminder { grid-template-columns: 1fr; }
+  .metric-primer { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+  .test-reminder ol, .metric-primer-grid, .speed-sdg { grid-template-columns: 1fr; }
+  .test-reminder ol { gap: 17px; }
+  .test-reminder li { padding-bottom: 3px; }
+}
