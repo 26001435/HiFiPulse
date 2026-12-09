@@ -1043,3 +1043,39 @@ html { scroll-padding-top: calc(var(--site-header-height, 90px) + 18px); }
   .test-reminder ol { gap: 17px; }
   .test-reminder li { padding-bottom: 3px; }
 }
+/* Deliberately schematic mesh: no fabricated coverage or animated measurements. */
+.concept-mesh { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, .8fr); gap: clamp(28px, 5vw, 74px); align-items: center; padding: clamp(28px, 4vw, 50px) 0; margin: 38px 0 55px; border-top: 2px solid var(--sea); border-bottom: 1px solid var(--line); }
+.concept-mesh > div, .mesh-figure { min-width: 0; }
+.concept-mesh h2 { font-family: var(--display-font); font-size: clamp(1.75rem, 3vw, 2.6rem); font-weight: 500; line-height: 1.16; letter-spacing: -.04em; max-width: 19ch; margin: 0 0 13px; }
+.concept-mesh p:not(.eyebrow) { color: var(--muted); max-width: 60ch; line-height: 1.65; }
+.mesh-controls { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
+.mesh-controls button { border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); padding: 8px 13px; font-size: .8rem; font-weight: 650; }
+.mesh-controls button:hover, .mesh-controls button[aria-pressed="true"] { border-color: var(--green); background: var(--green-light); color: var(--green); }
+.mesh-figure { margin: 0; padding: 20px; border: 1px solid var(--line); background: var(--surface); border-radius: 6px; }
+.mesh-figure svg { display: block; width: min(100%, 350px); height: auto; margin: auto; }
+.mesh-link { stroke: var(--line); stroke-width: 1.6; }
+.mesh-link.is-active { stroke: var(--sea); stroke-width: 2.4; }
+.mesh-node { fill: var(--muted); }
+.mesh-node.is-active { fill: var(--green); stroke: var(--surface); stroke-width: 2; r: 8; }
+.mesh-caption { min-height: 3.2em; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; line-height: 1.55; }
+@media (max-width: 700px) { .concept-mesh { grid-template-columns: 1fr; } }
+@media print { .concept-mesh { break-inside: avoid; } }
+/* A measured download dial inspired by familiar speed interfaces, without fake readings. */
+.speed-dial { max-width: 320px; margin: 12px auto 24px; text-align: center; color: var(--ink); }
+.speed-dial svg { display: block; width: min(100%, 260px); height: auto; margin: auto; overflow: visible; fill: none; }
+.dial-track, .dial-fill { stroke-width: 13; stroke-linecap: round; }
+.dial-track { stroke: var(--line); }
+.dial-fill { stroke: var(--sea); stroke-dasharray: 0 100; }
+.dial-fill[data-quality="poor"] { stroke: var(--danger); }
+.dial-fill[data-quality="fair"] { stroke: var(--ochre); }
+.dial-fill[data-quality="excellent"] { stroke: var(--green); }
+.dial-center { fill: var(--ink); }
+.dial-needle { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.speed-dial .dial-copy { display: flex; flex-direction: column; align-items: center; margin: -22px 0 0; }
+.speed-dial .dial-copy strong { font-size: clamp(1.6rem, 2.5vw, 2.2rem); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.speed-dial .dial-copy span { color: var(--muted); font-size: .78rem; }
+.speed-dial p { margin: 8px 0 0; color: var(--muted); font-size: .72rem; line-height: 1.4; }
+.metric-primer dt { display: flex; align-items: center; gap: 8px; }
+.metric-primer dt svg { width: 22px; height: 22px; fill: none; stroke: var(--sea); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.metric-primer dt span { margin-left: auto; }
+@media (prefers-reduced-motion: no-preference) { .dial-fill, .dial-needle { transition: stroke-dasharray .25s ease-out, d .25s ease-out; } }

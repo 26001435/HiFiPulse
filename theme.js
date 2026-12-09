@@ -10,6 +10,12 @@
   }
   function apply(value) {
     document.documentElement.dataset.theme = value;
+    // The supplied dark artwork has its own black background and wordmark.
+    // Keep the light artwork on light pages; only the header logo switches.
+    document.querySelectorAll('.brand-logo').forEach(function (image) {
+      var source = value === 'dark' ? 'assets/hifipulse-mark-dark.png' : 'assets/hifipulse-mark.png';
+      if (image.getAttribute('src') !== source) image.setAttribute('src', source);
+    });
     document.querySelectorAll('.theme-toggle').forEach(function (button) {
       var dark = value === 'dark';
       button.textContent = dark ? 'Light mode' : 'Dark mode';

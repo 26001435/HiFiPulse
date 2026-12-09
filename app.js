@@ -134,6 +134,21 @@
     meter.setAttribute("aria-valuetext", rating ? rating.label + ", " + $(id).textContent +
       (metric === "download" || metric === "upload" ? " Mbps" : " ms") : "Not measured");
     container.querySelector(".quality-label").textContent = rating ? rating.label : "Not measured";
+    if (metric === "download") {
+      // Decorative dial only. The exact measured value remains in the metric.
+      var dial = $("dial-fill");
+      var needle = $("dial-needle");
+      var fraction = measured ? Math.min(value, 100) / 100 : 0;
+      dial.style.strokeDasharray = (fraction * 100).toFixed(1) + " 100";
+      dial.dataset.quality = rating ? rating.key : "unmeasured";
+      needle.hidden = !measured;
+      if (measured) {
+        var angle = Math.PI * (1 - fraction);
+        needle.setAttribute("d", "M110 112 L" + (110 + 69 * Math.cos(angle)).toFixed(1) + " " +
+          (112 - 69 * Math.sin(angle)).toFixed(1));
+      }
+      $("dial-value").textContent = $(id).textContent;
+    }
   }
 
   var samples = [];
