@@ -9,7 +9,8 @@ test('new square logo is shared by header and favicon', () => {
   assert.equal(logo.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
   assert.equal(logo.readUInt32BE(16), 2000);
   assert.equal(logo.readUInt32BE(20), 2000);
-  assert.deepEqual(logo, favicon);
+  assert.equal(favicon.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  assert.notEqual(logo.equals(favicon), true, 'the browser tab uses the dark artwork');
   for (const page of ['index', 'about', 'guide', 'map', 'planner', 'rankings', 'wavelens']) {
     const html = fs.readFileSync(path.join(root, page + '.html'), 'utf8');
     assert.match(html, /aria-label="HiFiPulse home"/);

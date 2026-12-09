@@ -8,7 +8,7 @@
   <meta name="description" content="Measure your campus network and contribute an anonymous data point to the live coverage map.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://speed.cloudflare.com https://cloudflare.com https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
   <link rel="stylesheet" href="theme.css">
-  <script src="theme.js" defer></script><script src="socials.js" defer></script>
+  <script src="theme.js" defer></script><script src="mesh.js" defer></script><script src="socials.js" defer></script>
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="config.js" defer></script>
   <script src="engine.js" defer></script>
@@ -118,6 +118,16 @@
       </label>
       <p class="note">Lightweight reduces data use and is better for slow or metered connections. Neither size guarantees an exact data cost.</p>
 
+      <div class="speed-dial" aria-label="Download speed dial, illustrative scale from 0 to 100 Mbps; exact value is shown in the Download result below">
+        <svg viewBox="0 0 220 142" aria-hidden="true" focusable="false">
+          <path class="dial-track" d="M 27 112 A 83 83 0 1 1 193 112" pathLength="100"/>
+          <path class="dial-fill" id="dial-fill" d="M 27 112 A 83 83 0 1 1 193 112" pathLength="100"/>
+          <circle class="dial-center" cx="110" cy="112" r="5"/>
+          <path class="dial-needle" id="dial-needle" d="M110 112 L110 43"/>
+        </svg>
+        <div class="dial-copy"><strong id="dial-value">—</strong><span>Mbps download</span></div>
+        <p>Illustrative 0–100 Mbps scale; 100+ stays at the end. Exact readings appear below.</p>
+      </div>
       <div class="test-console-actions">
       <div class="actions">
         <button type="button" class="btn" id="btn-start">Start test</button>
@@ -190,10 +200,10 @@
     <section class="metric-primer" aria-labelledby="metric-primer-heading">
       <div class="metric-primer-intro"><p class="eyebrow">READ YOUR RESULT</p><h2 id="metric-primer-heading">Four numbers, four questions.</h2><p>These describe this connection at the time of the test—not Wi-Fi signal strength or a promise of future speed.</p><a href="guide.html">Explore the Wi-Fi guide →</a></div>
       <dl class="metric-primer-grid">
-        <div><dt>Download <span>Mbps</span></dt><dd>How quickly your device receives data, such as a lecture video. Higher is generally better.</dd></div>
-        <div><dt>Upload <span>Mbps</span></dt><dd>How quickly it sends data, such as an assignment or video-call feed. Higher is generally better.</dd></div>
-        <div><dt>Ping <span>ms</span></dt><dd>The round-trip delay to a test server. Lower usually feels more responsive.</dd></div>
-        <div><dt>Jitter <span>ms</span></dt><dd>How much that delay varies between probes. Lower is generally steadier for calls.</dd></div>
+        <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 20h16"/></svg>Download <span>Mbps</span></dt><dd>How quickly your device receives data, such as a lecture video. Higher is generally better.</dd></div>
+        <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V8m-4 4 4-4 4 4M4 4h16"/></svg>Upload <span>Mbps</span></dt><dd>How quickly it sends data, such as an assignment or video-call feed. Higher is generally better.</dd></div>
+        <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10m10-10a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16m16-16a11 11 0 0 1 0 16"/></svg>Ping <span>ms</span></dt><dd>The round-trip delay to a test server. Lower usually feels more responsive.</dd></div>
+        <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l2-5 4 10 3-7 2 2h5"/></svg>Jitter <span>ms</span></dt><dd>How much that delay varies between probes. Lower is generally steadier for calls.</dd></div>
       </dl>
     </section>
     <div class="hero">
@@ -204,6 +214,12 @@
       <a class="hero-help-link" href="#speed-faq-heading">Questions about data use or privacy? Read the quick answers ↓</a>
     </div>
 
+    <section class="concept-mesh" aria-labelledby="mesh-home-heading">
+      <div><p class="eyebrow">A RESEARCH LOOP, NOT A LIVE MAP</p><h2 id="mesh-home-heading">Explore how a connection becomes evidence.</h2><p>Each point is a conceptual observation, not a campus location or a measured signal. Choose a step to see how we move from tests to a fair comparison.</p>
+        <div class="mesh-controls" role="group" aria-label="Research loop steps"><button type="button" data-mesh-stage="measure" aria-pressed="true">01 Measure</button><button type="button" data-mesh-stage="explain" aria-pressed="false">02 Explain</button><button type="button" data-mesh-stage="verify" aria-pressed="false">03 Verify</button></div>
+      </div>
+      <figure class="mesh-figure"><svg viewBox="0 0 250 220" role="img" aria-label="Conceptual mesh of connected observations; highlighted points change with the selected research step"></svg><figcaption class="mesh-caption" role="status" aria-live="polite">Measure — Opt-in tests give a place, network and time context.</figcaption></figure>
+    </section>
     <section class="wave-teaser" aria-labelledby="wave-teaser-heading"><div><p class="eyebrow">NEXT QUESTION / EUREKA@KK12</p><h2 id="wave-teaser-heading">Can a passive plate help a weak spot?</h2><p>HiFiPulse measures the connection. WaveLens is a proposed Fresnel-zone experiment to test a physical response—not a proven gain or campus installation.</p></div><a href="wavelens.html">Meet the WaveLens concept ↗</a></section>
     <section class="speed-sdg" aria-labelledby="speed-sdg-heading">
       <div><p class="eyebrow">WHY ACCESS MATTERS</p><h2 id="speed-sdg-heading">A connection is part of the learning environment.</h2></div>
