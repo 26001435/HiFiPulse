@@ -27,6 +27,29 @@
         apply(next);
       });
     });
+    // Keep in-page anchors clear of the actual (responsive) sticky header.
+    var header = document.querySelector('.site-header');
+    if (header) {
+      var updateHeaderHeight = function () {
+        document.documentElement.style.setProperty('--site-header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
+      };
+      updateHeaderHeight();
+      if (window.ResizeObserver) new ResizeObserver(updateHeaderHeight).observe(header);
+      else window.addEventListener('resize', updateHeaderHeight);
+    }
+    var backToTop = document.createElement('button');
+    backToTop.type = 'button';
+    backToTop.className = 'back-to-top';
+    backToTop.textContent = '↑ Back to top';
+    backToTop.setAttribute('aria-label', 'Back to top');
+    backToTop.hidden = true;
+    document.body.appendChild(backToTop);
+    var updateBackToTop = function () { backToTop.hidden = window.scrollY < 300; };
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+    backToTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    });
     var dropdowns = Array.prototype.slice.call(document.querySelectorAll('.nav-dropdown'));
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function closeDropdown(dropdown) {
