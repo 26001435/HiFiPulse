@@ -48,3 +48,16 @@ p { max-width: 70ch; }
 @media (max-width: 560px) { .deck-header { flex-wrap: wrap; } .deck-header, .deck-nav { padding-inline: 16px; } #deck { padding: 16px; } .slide { padding: 24px 18px; } .team-list { grid-template-columns: 1fr 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print { :root { color-scheme: light; font-size: 13pt; } body { background: white; } .deck-header, .deck-nav { display: none; } #deck { max-width: none; margin: 0; padding: 0; } .slide, .deck-ready .slide { display: flex !important; min-height: 0; height: 100vh; border: none; border-top: 5px solid var(--forest); margin: 0; padding: 14mm; page-break-after: always; break-after: page; } .slide:last-child { page-break-after: auto; break-after: auto; } }
+/* Offline presentation keeps its own contact section without site dependencies. */
+.deck-socials { max-width: 1320px; margin: 0 auto 30px; padding: 28px; border-top: 2px solid var(--sea); display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+.deck-socials h2 { font-size: 2rem; margin: 0; }
+.deck-socials p { color: var(--muted); }
+.deck-social-actions, .deck-social-platforms { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 9px; }
+.deck-social-actions { flex-direction: column; }
+.deck-social-actions a, .deck-social-platforms button { border: 1px solid var(--line); border-radius: 999px; padding: 9px 15px; background: var(--surface); color: var(--forest); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; }
+.deck-social-actions a { background: var(--forest); color: white; }
+.deck-social-platforms button:disabled { opacity: 1; border-style: dashed; color: var(--muted); background: var(--paper); }
+.deck-social-platforms svg { width: 18px; height: 18px; fill: currentColor; }
+.deck-socials small { grid-column: 1 / -1; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+@media (max-width: 700px) { .deck-socials { grid-template-columns: 1fr; padding: 20px; } }
+@media print { .deck-socials { display: none; } }
