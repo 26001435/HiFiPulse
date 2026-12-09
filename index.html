@@ -23,9 +23,8 @@
 <body>
 
   <header class="site-header">
-    <a class="brand" href="index.html">
-      <img class="brand-logo" src="assets/hifipulse-mark.png" width="18" height="23" alt="">
-      HiFiPulse
+    <a class="brand" href="index.html" aria-label="HiFiPulse home">
+      <img class="brand-logo" src="assets/hifipulse-mark.png" width="52" height="52" alt="">
     </a>
     <nav class="site-nav" aria-label="Main">
       <div class="nav-group"><a href="about.html">About us</a><details class="nav-dropdown"><summary class="nav-expand" aria-label="Toggle About us menu"><span class="nav-chevron" aria-hidden="true"></span></summary>
@@ -41,6 +40,14 @@
 
   <main class="speed-main">
     <h1 class="visually-hidden">HiFiPulse speed test</h1>
+    <section class="test-reminder" aria-labelledby="test-reminder-heading">
+      <div><p class="eyebrow">BEFORE YOUR TEST</p><h2 id="test-reminder-heading">A fair reading starts here.</h2></div>
+      <ol>
+        <li><strong>Close background streams</strong><span>Pause YouTube, Spotify, updates and downloads on this device while measuring.</span></li>
+        <li><strong>Stay in one place</strong><span>Keep the same device and network for comparisons; avoid moving during the test.</span></li>
+        <li><strong>Choose your data use</strong><span>Start with Lightweight on a slow or metered connection. Testing transfers data.</span></li>
+      </ol>
+    </section>
     <div class="speed-workspace">
       <section class="run-overview" aria-label="Speed test progress">
       <p class="eyebrow">YOUR TEST RUN</p>
@@ -180,6 +187,15 @@
 
     </div>
     <section class="card" id="result" hidden aria-live="polite"></section>
+    <section class="metric-primer" aria-labelledby="metric-primer-heading">
+      <div class="metric-primer-intro"><p class="eyebrow">READ YOUR RESULT</p><h2 id="metric-primer-heading">Four numbers, four questions.</h2><p>These describe this connection at the time of the test—not Wi-Fi signal strength or a promise of future speed.</p><a href="guide.html">Explore the Wi-Fi guide →</a></div>
+      <dl class="metric-primer-grid">
+        <div><dt>Download <span>Mbps</span></dt><dd>How quickly your device receives data, such as a lecture video. Higher is generally better.</dd></div>
+        <div><dt>Upload <span>Mbps</span></dt><dd>How quickly it sends data, such as an assignment or video-call feed. Higher is generally better.</dd></div>
+        <div><dt>Ping <span>ms</span></dt><dd>The round-trip delay to a test server. Lower usually feels more responsive.</dd></div>
+        <div><dt>Jitter <span>ms</span></dt><dd>How much that delay varies between probes. Lower is generally steadier for calls.</dd></div>
+      </dl>
+    </section>
     <div class="hero">
       <p class="eyebrow">WHY WE MEASURE</p>
       <h2>Measure the connection <span class="heading-emphasis">you actually use.</span></h2>
@@ -189,6 +205,10 @@
     </div>
 
     <section class="wave-teaser" aria-labelledby="wave-teaser-heading"><div><p class="eyebrow">NEXT QUESTION / EUREKA@KK12</p><h2 id="wave-teaser-heading">Can a passive plate help a weak spot?</h2><p>HiFiPulse measures the connection. WaveLens is a proposed Fresnel-zone experiment to test a physical response—not a proven gain or campus installation.</p></div><a href="wavelens.html">Meet the WaveLens concept ↗</a></section>
+    <section class="speed-sdg" aria-labelledby="speed-sdg-heading">
+      <div><p class="eyebrow">WHY ACCESS MATTERS</p><h2 id="speed-sdg-heading">A connection is part of the learning environment.</h2></div>
+      <div><p>Our work is guided by <strong>SDG 4</strong> (quality education), <strong>SDG 9</strong> (infrastructure) and <strong>SDG 10</strong> (reduced inequalities). These are goals, not impacts the prototype has already achieved.</p><a href="about.html#vision-heading">Read our mission and equity goals →</a></div>
+    </section>
     <section class="proposal-presentation" aria-labelledby="proposal-presentation-heading">
       <div>
         <p class="eyebrow">PITRAM / PRESENTATION</p>
